@@ -33,12 +33,16 @@ function draw() {
   background(colors4[0], colors4[1], colors4[2]);
   strokeWeight (5);
   //move mouse to affect circles
+  fill (colors1[0], colors1[1], colors1[2]);
   stroke (colors1[0], colors1[1], colors1[2]);
   ellipse (200, 150, mouseX, mouseY);
+    fill (colors2[0], colors2[1], colors2[2]);
   stroke (colors2[0], colors2[1], colors2[2]);
   ellipse (400, 300, mouseX, mouseY);
+    fill (colors3[0], colors3[1], colors3[2]);
   stroke (colors3[0], colors3[1], colors3[2]);
   ellipse (600, 150, mouseX, mouseY);
+    fill (colors5[0], colors5[1], colors5[2]);
   stroke (colors5[0], colors5[1], colors5[2]);
   ellipse (right, 500, groworshrink, groworshrink2)
 
